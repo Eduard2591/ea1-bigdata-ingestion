@@ -1,0 +1,5 @@
+REPORTE DE AUDITORÍA
+====================
+Registros extraídos API: 166
+Registros en Base de Datos: 166
+Estado: OK - Datos almacenados correctamente
